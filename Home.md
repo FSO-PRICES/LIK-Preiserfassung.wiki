@@ -1,4 +1,4 @@
-# About this documentation
+### About this documentation
 
 Application: LIK-Preiserfassung
 Release 2.1.008
