@@ -5,5 +5,8 @@
   * “Preismeldungen” (Prices): imports all price data of the current survey period: files starting with “Prix_”
 * Press button “Importieren” (import), when all files selected.
 * The date of the last import is displayed to the right of the button when completed. Depending on the amount of data, the import can take several minutes.
-* Note: Data must correspond to the same month! Next month's import overwrites all existing data.
+* Note: Data must correspond to the same month! Next month's import overwrites all 
+existing data.
+
+![](\\adb.intra.admin.ch\userhome$\BFS-01\U80715059\config\Desktop\GitHub-Bilder)
 
