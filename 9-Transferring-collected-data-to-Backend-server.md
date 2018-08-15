@@ -1,0 +1,3 @@
+-	When all data has been collected, go to the start screen, connect the device to the backend server and synchronize the data. The data is now visible in the AdminApp, but still editable on the survey device. Regular data synchronization ensures data backup and enables the administrator to remotely track and, if necessary, support the survey.
+-	By uploading the data, the data is still visible on the survey device, but can no longer be edited, which is now only possible in the AdminApp. 
+-	If necessary, the Admin can reset a single price set, which becomes editable again after a new synchronization on the survey device.
