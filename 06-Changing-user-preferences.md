@@ -1,1 +1,2 @@
--	Users can change settings such as contact information and preferred application language (DE/FR/IT and EN) under the user profile at the top left (portrait icon). (Note: The test data does not include the basket in English, in this case only the position numbers are displayed.)
+-	Users can change settings such as contact information and preferred application language (DE/FR/IT and EN) under the user profile at the top left (portrait icon). 
+- Note: The test data does not include the basket in English, in this case the basket is displayed in German instead. To change this you may translate the German basket.
