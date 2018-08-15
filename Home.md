@@ -1,5 +1,4 @@
-LIK-Preiserfassung
-Release 2.1.008
+#### LIK-Preiserfassung (Release 2.1.008)
 
 This wiki is only a short user introduction, which we will update from time to time.
 
