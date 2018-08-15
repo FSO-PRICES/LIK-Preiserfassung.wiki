@@ -1,4 +1,4 @@
-* Copy the testdata files (also available on GitHub for a 3 month period) on your backend server.
+* Copy the testdata files (contact us to get testdata for a 3 month period: www.lik.bfs.admin.ch) on your backend server.
 * Launch AdminApp and go to tab “Import” and select the data from your file directory (“Datei auswählen”-button):
   * “Warenkorb” (Basket of goods and services): Since the SurveyApp is multilingual (we cover three different language areas in Switzerland), you need to import the basket schemes in all three languages: files starting with “ErhSch_”. 
   *   “Preismeldestellen” (Outlets): imports all shops of the current survey period: file starting with “PMS_”
