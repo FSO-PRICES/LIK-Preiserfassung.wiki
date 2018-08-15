@@ -1,0 +1,3 @@
+-	1x PC/Workstation for survey administration (Linux, Windows)
+-	1x Internet- (via Internet) or WLAN-Router (for local network)
+-	Tablet or desktop devices for survey (Android, Windows)
