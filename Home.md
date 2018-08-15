@@ -1,6 +1,4 @@
-### About this documentation
-
-Application: LIK-Preiserfassung
+LIK-Preiserfassung
 Release 2.1.008
 
 This wiki documentation is only a short user manual, which we occasionally update. 
