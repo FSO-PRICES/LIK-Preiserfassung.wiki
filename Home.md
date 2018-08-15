@@ -1,1 +1,1 @@
-Welcome to the LIK-Preiserfassung wiki!
+[Please contact for PDF](www.lik.bfs.admin.ch)
