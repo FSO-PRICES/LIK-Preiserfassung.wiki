@@ -1,1 +1,1 @@
-Please contact us for PDF: www.lik.bfs.admin.ch
+Please contact us for documentation (PDF) and testdata (TXT/ZIP): www.lik.bfs.admin.ch
