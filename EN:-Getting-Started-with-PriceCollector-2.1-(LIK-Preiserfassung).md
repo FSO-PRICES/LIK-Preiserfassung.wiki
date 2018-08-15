@@ -12,6 +12,11 @@ Getting started
 
 Importing survey data
 -	Copy the testdata files (also available on GitHub for a 3 month period) on your backend server.
+
+* Item 1
+* Item 2
+  * Item 2a
+  * Item 2b
 -	Launch AdminApp and go to tab “Import” and select the data from your file directory (“Datei auswählen”-button):
  *- “Warenkorb” (Basket of goods and services): Since the SurveyApp is multilingual (we cover three different language areas in Switzerland), you need to import the basket schemes in all three languages: files starting with “ErhSch_”. 
  *- “Preismeldestellen” (Outlets): imports all shops of the current survey period: file starting with “PMS_”
