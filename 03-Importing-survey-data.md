@@ -10,3 +10,5 @@
 [[https://github.com/FSO-PRICES/img/1.jpg]]
 
 ![](https://github.com/FSO-PRICES/img/1.jpg)
+
+![](https://github.com/FSO-PRICES/img/1.png)
