@@ -9,6 +9,6 @@
 
 [[https://github.com/FSO-PRICES/img/1.jpg|alt=test0]]
 
-![test1](https://github.com/FSO-PRICES/img/1.jpg)
+![test1](https://github.com/FSO-PRICES/img/blob/master/1.jpg)
 
 ![test2](https://github.com/FSO-PRICES/img/1.png)
