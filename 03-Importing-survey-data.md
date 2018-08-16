@@ -7,8 +7,4 @@
 * The date of the last import is displayed to the right of the button when completed. Depending on the amount of data, the import can take several minutes.
 * Note: Data must correspond to the same month! Next month's import overwrites all existing data.
 
-[[https://github.com/FSO-PRICES/img/1.jpg|alt=test0]]
-
-![test1](https://github.com/FSO-PRICES/img/blob/master/1.jpg)
-
-![test2](https://github.com/FSO-PRICES/img/1.png)
+![](https://github.com/FSO-PRICES/img/blob/master/1.jpg)
