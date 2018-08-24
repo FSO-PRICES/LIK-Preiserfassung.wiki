@@ -7,4 +7,4 @@ If there is no proxy yet, here are two instructions for setting up a proxy:
 - Windows: https://blogs.msdn.microsoft.com/friis/2016/08/25/setup-iis-with-url-rewrite-as-a-reverse-proxy-for-real-world-apps/
 - Linux: https://cwiki.apache.org/confluence/display/COUCHDB/Nginx+as+a+proxy
 
-Note: For the basic installation of the CouchDB 1.6 on Linux or OS server, see also the detailed installation guide, which we also offer on GitHub (Tablet 2.x_CouchDB_InstallationGuide.pdf).
+Note: For the basic installation of the CouchDB 1.6 on Linux or OS server, see also the detailed [installation guide](https://github.com/FSO-PRICES/img/blob/master/CouchDB_1.6_InstallationGuide.pdf).
