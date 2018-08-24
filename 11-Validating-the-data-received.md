@@ -4,6 +4,6 @@
 -	Admin can change the validation status (black, red and green) by moving the slider to the desired position. 
 -	The user can also set all prices contained in the active control query to the verified/OK status by clicking on the button [Alle angezeigten Preismeldungen als geprüft markieren].
 
- 
+![](https://github.com/FSO-PRICES/img/blob/master/19.jpg) 
 
 -	Note: Implemented controlling lists are drafts and are still under development. Requirements vary by survey organization, but can be easily customized in code.
