@@ -1,3 +1,5 @@
 -	Prices (“Preismeldungen”) are exported if verified but not yet exported (incremental). It is therefore not possible to export the same data a second time.
 -	Outlet (“Preismeldestellen”) and survey staff (“Preiserheber”) lists are exported as complete version of the currently available data (integral). Admin normally exports this data only after the survey is finished. This data is only forwarded for the next month and is not required for the actual index calculation.
 -	Export creates an envelope (XML) for secure data exchange application (www.sedex.ch), which we use for the entire data transfer with our external survey partner, and the corresponding data file (TXT) as a formatted input file for the Swiss price statistical platform (“PRESTA”), which we use for further data processing.
+
+![](https://github.com/FSO-PRICES/img/blob/master/20.jpg)
