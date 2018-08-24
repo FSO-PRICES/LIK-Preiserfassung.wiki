@@ -8,22 +8,11 @@
 
 ![](https://github.com/FSO-PRICES/img/blob/master/10.JPG)
 
-Code | DE | EN
----- | ------- | -----
-Code 99	| Standardabbuchung | Standard entry
-Code S | Saisonal fehlend | Seasonal out of stock
-Code R | Aktuell nicht an Lager | Out of stock
-Code 1 | Direkter Ersatz | Direct substitution
-Code 2 | Neue Preismeldung mit Vorperiodenpreis | New item with price of previous period
-Code 3 | Neue Preismeldung | New item
-Code 7 | Verkettung | Chaining
-Code 0 | Preisreihe beenden | Discontinue the price series
-
 -	Employees should also specify whether the current price is a regular or a special offer (radio button for Special Offer: ”Aktion”).
 -	All records are validated by the app and a warning message can prompt staff to review and/or comment on data (e.g. if the price change is outside the range defined in the monthly imported basket).
 -	In the left menu bar, the user can switch to secondary data level of the item (product specifications, information about price, notes, comments and questions) or the variety (standard quantity, examples, periodicity, admitted price change etc.). Some information must be filled in the first time a new item is entered.
 
-![](https://github.com/FSO-PRICES/img/blob/master/11.jpg)
+![](https://github.com/FSO-PRICES/img/blob/master/11.JPG)
 
 -	Next to the product description you will find the number of items entered vs. required and the button [++] for new items in the active survey position.
 
@@ -42,6 +31,6 @@ Code 0 | Preisreihe beenden | Discontinue the price series
 -	You can change the sequence using Drag&Drop (orientation icon to the right of the element), see on the left.
 -	You can also change the sequence by assigning a sequence of numbers (1 corresponds to the starting point for all following numbered elements), see on the right.
 
-![](https://github.com/FSO-PRICES/img/blob/master/16.jpg)
+![](https://github.com/FSO-PRICES/img/blob/master/16.JPG)
 
 -	Note: The storage time is used for next month's item order (but not displayed in the current month). Since this hidden order automatism does not seem to suit all users, we will probably implement manual order as standard in the future.
