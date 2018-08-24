@@ -1,4 +1,4 @@
--	The Admin can follow the poll in the AdminApp in the Status tab. 
+-	The Admin can follow the survey in the AdminApp in the Status tab. 
 -	Note: Use the [Statusbericht aktualisieren]-button to update the survey report with the latest entries. However, the data is updated automatically at restart.
 -	After the data has been transferred to the survey devices, the numbers of prices are displayed colorless for the time being.
 
