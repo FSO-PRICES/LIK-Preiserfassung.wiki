@@ -1,4 +1,4 @@
-#### LIK-Preiserfassung (based on release 2.1.008)
+#### LIK-Preiserfassung (based on release 2.1.008, will be updated soon)
 
 This wiki is only a short user introduction, which we will update from time to time.
 
