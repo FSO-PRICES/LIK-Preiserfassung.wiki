@@ -1,6 +1,7 @@
 Short instructions for the configuration of CouchDb (v.1.6.1) after installation. In this manual, the destination address is "localhost". If you have to address the CouchDB instance with an IP, then replace localhost with the IP:
 
 1.	First, deactivate the so-called "admin-party" by adding an administrator account as follows:
+
 a.	Address the Futon GUI of couchDB (http://localhost:5984/_utils/) and click on "Fix this" at the bottom right corner of "Welcome to Admin Party!
 
 ![](https://github.com/FSO-PRICES/img/blob/master/21.jpg)
@@ -27,7 +28,7 @@ b.	Change the following values in the "cors" section:
 ![](https://github.com/FSO-PRICES/img/blob/master/25.JPG)
 
 c.	In the «httpd» section:
-•	with enable_cors: true
+- with enable_cors: true
 
 At the end, the configuration looks like this:
 
