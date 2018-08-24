@@ -6,7 +6,7 @@
 -	Details are displayed in the center of the screen, including item description, price and quantity of the previous period, the current period is empty.
 -	The code list for price treatment is located directly below the input fields for price and quantity for the current period. The code list allows employees to explain missing values or select the correct rules for different types of article replacement: 
 
-![](https://github.com/FSO-PRICES/img/blob/master/10.jpg)
+![](https://github.com/FSO-PRICES/img/blob/master/10.JPG)
 
 Code | DE | EN
 ---- | ------- | -----
