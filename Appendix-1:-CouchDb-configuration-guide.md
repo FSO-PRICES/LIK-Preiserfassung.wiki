@@ -1,4 +1,4 @@
-Short instructions for the configuration of CouchDb (v.1.6.1) after installation (Note: For the basic installation of the CouchDB 1.6 on Linux or OS server, see also the detailed [installation guide](https://github.com/FSO-PRICES/img/blob/master/CouchDB_1.6_InstallationGuide.pdf).)
+Short instructions for the configuration of CouchDb (v.1.6.1) after installation (Note: For the basic installation of the CouchDB 1.6 on Linux or OS server, see also the detailed [installation and configuration guide for CouchDB 1.6.1](https://github.com/FSO-PRICES/img/blob/master/CouchDB_1.6_InstallationGuide.pdf) and [(**N E W**) configuration guide for CouchDB 2.3.1.] (https://github.com/FSO-PRICES/img/blob/master/CouchDB_2.3.1_ConfigurationGuide.pdf))
 
 In this manual, the destination address is "localhost". If you have to address the CouchDB instance with an IP, then replace localhost with the IP:
 
